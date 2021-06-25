@@ -23,3 +23,13 @@ date: 1 January 2000
 ![[Chapter3]]
 ![[Glossary]]
 ```
+## Further information
+
+**Bugs**:
+* [Embed syntax with block references doesn't work (#23)](https://github.com/OliverBalfour/obsidian-pandoc/issues/23)
+
+**Useful tips**:
+* If you want to export a folder as one document without manually creating a file of `![[includes]]`, see the [instructions here](https://github.com/OliverBalfour/obsidian-pandoc/issues/41). (Requires some command-line foo and will only work on Mac/Linux, or Windows in WSL or Git Bash)
+
+**Feature requests**:
+* [Export from outline (#43)](https://github.com/OliverBalfour/obsidian-pandoc/issues/43) (if this would be useful for you, just hit the :+1: react on the issue
