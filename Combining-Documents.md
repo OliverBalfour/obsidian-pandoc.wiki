@@ -6,7 +6,7 @@ You can embed notes in other notes using `![[note name]]` syntax. This plugin gi
 
 ## Using YAML to configure metadata
 
-You can add title, author, etc. fields which Pandoc will give special treatment to in the [YAML front matter](https://help.obsidian.md/Advanced+topics/YAML+front+matter). (For more info on YAML metadata fields, see [here](https://stackoverflow.com/a/26490978/4642943).)
+You can add title, author, etc. fields which Pandoc will give special treatment to in the [YAML front matter](https://help.obsidian.md/Advanced+topics/YAML+front+matter). (For more info on YAML metadata fields, see the [docs](https://pandoc.org/MANUAL.html#metadata-variables) and some [caveats](https://stackoverflow.com/a/26490978/4642943).)
 
 ## Complete example
 
