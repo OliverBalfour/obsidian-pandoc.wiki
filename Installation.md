@@ -17,9 +17,11 @@ This plugin is currently under review and must be manually installed for now. Se
 
 A common issue is that the settings page will display the red error message `Pandoc is not installed or accessible on your PATH. This plugin's functionality will be limited.`
 
-If you encounter this issue, there is a setting called `Pandoc path` near the bottom which you should set to:
-* Mac/Linux: the output of `which pandoc` in a terminal
-* Windows: the output of `Get-Command pandoc` in PowerShell
+If you encounter this issue:
+1. Open the plugin settings and scroll to the bottom
+2. There is a setting called `Pandoc path`. Set this setting to:
+    * Mac/Linux: the output of `which pandoc` in a terminal
+    * Windows: the output of `Get-Command pandoc` in PowerShell
 
 After fixing it, relaunch Obsidian and it should (:crossed_fingers:) work!
 
