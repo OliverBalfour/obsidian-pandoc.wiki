@@ -28,6 +28,8 @@ bibliography: /path/to/test.bib
 Rest of document, citing stuff like @srivastava2014dropout
 ```
 
+Note: it's also possible to put `--metadata bibliography=/path/to/report.bib` (without any quotes) on a new line in the `Extra Pandoc arguments` setting if that makes it easier.
+
 4. In the plugin settings, make the following changes
   * Set "Export files from HTML or markdown?" to "Markdown"
   * Append `--citeproc` to "Extra Pandoc arguments"
