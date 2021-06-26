@@ -28,7 +28,7 @@ bibliography: /path/to/test.bib
 Rest of document, citing stuff like @srivastava2014dropout
 ```
 
-Note: it's also possible to put `--metadata bibliography=/path/to/report.bib` (without any quotes) on a new line in the `Extra Pandoc arguments` setting if that makes it easier.
+**Note**: it's also possible to put `--metadata bibliography=/path/to/report.bib` (without any quotes) on a new line in the `Extra Pandoc arguments` setting to save typing.
 
 4. In the plugin settings, make the following changes
   * Set "Export files from HTML or markdown?" to "Markdown"
@@ -36,11 +36,13 @@ Note: it's also possible to put `--metadata bibliography=/path/to/report.bib` (w
 
 5. Export to whichever format you like
 
+6. :tada: :tada: :tada:
+
 ## Future direction
 
 Having to choose between citations and Obsidian markdown kinda sucks. I'm still thinking of ways to resolve this, but don't expect a perfect solution anytime soon.
 
-My current ideas to make it slightly easier are
+My current ideas to make it slightly easier are:
 * Add a YAML frontmatter setting to choose between Pandoc/Obsidian markdown when exporting at a file level. This will mean you can default to Obsidian markdown and only revert to Pandoc where necessary.
 * Add some settings to hide away the complexities of `--citeproc`, the CSL-JSON vs BibTeX formats, default bibliography metadata fields, etc. Rename the "Export files from ..." setting to choose between Pandoc and Obsidian markdown rather than choosing between input formats which is slightly less intuitive.
 * Can we leverage another plugin like the Obsidian citations plugin to do the heavy lifting?
