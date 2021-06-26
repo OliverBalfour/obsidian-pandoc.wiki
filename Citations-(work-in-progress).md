@@ -40,4 +40,5 @@ Having to choose between citations and Obsidian markdown kinda sucks. I'm still 
 
 My current ideas to make it slightly easier are
 * Add a YAML frontmatter setting to choose between Pandoc/Obsidian markdown when exporting at a file level. This will mean you can default to Obsidian markdown and only revert to Pandoc where necessary.
-* Add some settings to hide away the complexities of `--citeproc`, the CSL-JSON vs BibTeX formats, etc. Rename the "Export files from ..." setting to choose between Pandoc and Obsidian markdown rather than choosing between input formats which is slightly less intuitive.
+* Add some settings to hide away the complexities of `--citeproc`, the CSL-JSON vs BibTeX formats, default bibliography metadata fields, etc. Rename the "Export files from ..." setting to choose between Pandoc and Obsidian markdown rather than choosing between input formats which is slightly less intuitive.
+* Can we leverage another plugin like the Obsidian citations plugin to do the heavy lifting?
