@@ -9,4 +9,5 @@ This plugin is currently under review and must be manually installed for now. Se
 3. Create or empty the folder `vault/.obsidian/plugins/obsidian-pandoc`
 4. Copy the downloaded files into that folder
 5. Reload Obsidian
-6. :tada: it (hopefully) works!
+6. Enable it in the community plugins settings menu
+7. :tada: it (hopefully) works!
