@@ -1,6 +1,6 @@
 ## Community Plugins List
 
-**This plugin is now installable in the community plugins list**
+**This plugin is now installable in the community plugins list**. You must [install Pandoc](https://pandoc.org/installing.html) first if you have not already.
 
 ## Manual Installation (not recommended)
 
