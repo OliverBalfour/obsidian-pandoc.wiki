@@ -1,8 +1,8 @@
 ## Community Plugins List
 
-This plugin is currently under review and must be manually installed for now. See here for progress: [obsidian-releases#294](https://github.com/obsidianmd/obsidian-releases/pull/294)
+**This plugin is now installable in the community plugins list**
 
-## Manual Installation
+## Manual Installation (not recommended)
 
 1. [Install Pandoc](https://pandoc.org/installing.html) if you have not already (without Pandoc only the HTML export works)
 2. Visit the latest release on the [releases page](https://github.com/OliverBalfour/obsidian-pandoc/releases).
